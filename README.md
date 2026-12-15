@@ -76,4 +76,4 @@ Full license texts and attributions are available inside the app under **Menu â†
 
 ReBand is released under the [MIT License](LICENSE).
 
-*Microsoft Band is a trademark of Microsoft Corporation. ReBand is an independent, community-maintained open-source project and is not affiliated with or endorsed by Microsoft.*
+*Microsoft Band is a trademark of Microsoft Corporation. ReBand is an independent, open-source project and is not affiliated with or endorsed by Microsoft.*
