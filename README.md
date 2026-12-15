@@ -61,6 +61,7 @@ ReBand's code, reverse-engineering scripts, tests, and documentation were develo
 
 ---
 
+
 ## Third-Party Attributions
 
 Full license texts and attributions are available inside the app under **Menu → About → Open Source Licenses**, including:
@@ -68,7 +69,10 @@ Full license texts and attributions are available inside the app under **Menu �
 - **Open-Meteo** (`CC BY 4.0`) & **UCSD SOPAC / Garner Archive** (Public Data)
 - **AndroidX / Jetpack Compose / Room / Health Connect**, **Vico Charts**, **osmdroid**, **ZXing Android Embedded**, **Haze** (`Apache 2.0`)
 - **Microsoft Fluent System Icons** (`MIT`) & **Microsoft Selawik Typography** (`SIL OFL 1.1`)
-- **MicrosoftBandDev** (`msband-lib-9th`, `archive`) — community protocol reference
+- **ksiazkowicz / libmsftband** (`MIT`, [GitHub](https://github.com/ksiazkowicz/libmsftband)) — sensor & notification protocol definitions
+- **hire-marat / msband-py** ([GitHub](https://github.com/hire-marat/msband-py)) — Zippy framing, push service UUIDs & vibration pattern IDs
+- **Freeyourgadget / Gadgetbridge PR #2746** (`ITCactus/MsftBandConstants.java`, [Codeberg](https://codeberg.org/Freeyourgadget/Gadgetbridge)) — Band hardware Bluetooth UUID reference
+- **MicrosoftBandDev** (`msband-lib-9th`, `archive`) — community protocol & firmware layout reference
 
 ---
 
