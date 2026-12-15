@@ -1,0 +1,4 @@
+Microsoft Fluent System Icons
+https://github.com/microsoft/fluentui-system-icons
+Selected 24px regular and filled SVG assets converted to Android vector drawables.
+Retrieved 2026-10-16. MIT license included alongside this notice.

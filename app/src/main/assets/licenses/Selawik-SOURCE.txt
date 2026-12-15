@@ -1,0 +1,4 @@
+Microsoft Selawik, release 1.01
+https://github.com/microsoft/Selawik
+https://github.com/microsoft/Selawik/releases/tag/1.01
+Unmodified TTF files; filenames adapted for Android resources.

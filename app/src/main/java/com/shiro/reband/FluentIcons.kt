@@ -1,0 +1,53 @@
+package com.shiro.reband
+
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.res.vectorResource
+
+// Official Microsoft Fluent System Icons. License bundled in assets/licenses.
+object FluentIcons {
+    val Home: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_home_24_regular)
+    val HomeFilled: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_home_24_filled)
+    val Bedtime: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_weather_moon_24_regular)
+    val BedtimeFilled: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_weather_moon_24_filled)
+    val Favorite: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_heart_24_regular)
+    val FavoriteFilled: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_heart_24_filled)
+    val Settings: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_settings_24_regular)
+    val SettingsFilled: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_settings_24_filled)
+    val Palette: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_color_24_regular)
+    val DirectionsWalk: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_person_walking_24_regular)
+    val DirectionsBike: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_vehicle_bicycle_24_regular)
+    val LocalFireDepartment: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_fire_24_regular)
+    val Place: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_location_24_regular)
+    val LocationOn: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_location_24_regular)
+    val Info: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_info_24_regular)
+    val MoreVert: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_more_vertical_24_regular)
+    val Bluetooth: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_bluetooth_24_regular)
+    val HelpOutline: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_question_circle_24_regular)
+    val Thermostat: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_temperature_24_regular)
+    val WbSunny: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_weather_sunny_24_regular)
+    val Bolt: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_flash_24_regular)
+    val Download: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_arrow_download_24_regular)
+    val Refresh: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_arrow_clockwise_24_regular)
+    val Dashboard: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_apps_24_regular)
+    val Watch: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_smartwatch_24_regular)
+    val AddPhotoAlternate: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_image_add_24_regular)
+    val Schedule: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_clock_24_regular)
+    val Share: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_share_24_regular)
+    val Folder: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_folder_24_regular)
+    val Check: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_checkmark_24_regular)
+    val Close: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_dismiss_24_regular)
+    val ArrowBack: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_arrow_left_24_regular)
+    val ExpandMore: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_chevron_down_24_regular)
+    val ExpandLess: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_chevron_up_24_regular)
+    val FitnessCenter: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_dumbbell_24_regular)
+    val BugReport: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_bug_24_regular)
+    val Build: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_wrench_24_regular)
+    val Crop: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_crop_24_regular)
+    val CloudUpload: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_cloud_arrow_up_24_regular)
+    val DirectionsRun: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_dumbbell_24_regular)
+    val DirectionsRunFilled: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_dumbbell_24_filled)
+    val ChevronRight: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_chevron_right_24_regular)
+    val Bed: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_bed_24_regular)
+    val Footsteps: ImageVector @Composable get() = ImageVector.vectorResource(R.drawable.ic_fluent_footsteps_24)
+}

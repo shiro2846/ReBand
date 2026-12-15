@@ -1,0 +1,60 @@
+# Android / Gradle / Kotlin build outputs & IDE files
+*.iml
+.gradle/
+.kotlin/
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Release artifacts & signing keys
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Proprietary Microsoft firmware binaries, PC sync tools, flash dumps & Ghidra archives
+/firmware/*.bin
+/firmware/extracted/
+/pcsync/
+/docs/
+/scripts/
+/decomp_docs/
+/docs/eflash-extracts/
+/docs/ghidra/
+/docs/gps-ephemeris-archive/
+*.gzf
+*.gpr
+*.rep/
+
+# Local AI agent tooling & attachments
+/.agents/
+/.claude/
+/.qwen/
+/.superpowers/
+/.codex-attachments/
+/skills-lock.json
+
+# Personal captures, screenshots & health data
+/screenshots/
+/docs/sleep-investigation/*
+!/docs/sleep-investigation/README.md
+!/docs/sleep-investigation/LIVE_SLEEP.md

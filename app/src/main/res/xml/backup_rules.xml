@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="ai_assistant_prefs.xml" />
+    <exclude domain="sharedpref" path="finance_tile_prefs.xml" />
+    <exclude domain="sharedpref" path="reply_sequence.xml" />
+    <exclude domain="sharedpref" path="fitness_sync.xml" />
+    <exclude domain="sharedpref" path="band_gps_ephemeris_prefs.xml" />
+</full-backup-content>

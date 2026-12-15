@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ReBand</string>
+    <string name="notification_service_name">Microsoft Band 2 Notification Forwarder</string>
+</resources>
