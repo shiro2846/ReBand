@@ -506,6 +506,37 @@ private fun LicensesScreen(onBack: () -> Unit) {
     val referenceEntries = remember {
         listOf(
             LicenseEntry(
+                name = "ksiazkowicz / libmsftband",
+                flair = "Protocol (MIT)",
+                author = "ksiazkowicz & contributors",
+                license = "MIT",
+                description = "Sensor packet parsing and push/notification protocol definitions (BandSensors, BandNotification).",
+                sourceUrl = "https://github.com/ksiazkowicz/libmsftband",
+                customLicenseText = "MIT License\n\n" +
+                    "Copyright (c) ksiazkowicz and libmsftband contributors.\n\n" +
+                    "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\n" +
+                    "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\n" +
+                    "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT."
+            ),
+            LicenseEntry(
+                name = "hire-marat / msband-py",
+                flair = "Protocol Ref",
+                author = "hire-marat & contributors",
+                license = "Reference",
+                description = "Zippy framing, Bluetooth service UUIDs, and vibration pattern IDs (BandProtocol, ZippyProtocol, BandVibration).",
+                sourceUrl = "https://github.com/hire-marat/msband-py",
+                customLicenseText = "Referenced for Microsoft Band Zippy framing, push service UUIDs, and firmware vibration pattern IDs (upstream of MicrosoftBandDev/msband-lib-9th)."
+            ),
+            LicenseEntry(
+                name = "Gadgetbridge (PR #2746)",
+                flair = "UUID Reference",
+                author = "Freeyourgadget / Gadgetbridge contributors (ITCactus)",
+                license = "AGPL-3.0 (Ref)",
+                description = "Hardware Bluetooth GATT / RFCOMM UUID constants (ITCactus/MsftBandConstants.java) referenced in BandUUIDs.",
+                sourceUrl = "https://codeberg.org/Freeyourgadget/Gadgetbridge",
+                customLicenseText = "Gadgetbridge PR #2746 (ITCactus/MsftBandConstants.java) was referenced solely for Microsoft Band hardware Bluetooth service and characteristic UUID constants. No Gadgetbridge source code is copied into ReBand."
+            ),
+            LicenseEntry(
                 name = "MicrosoftBandDev / msband-lib-9th",
                 flair = "Reference",
                 author = "MicrosoftBandDev contributors",
