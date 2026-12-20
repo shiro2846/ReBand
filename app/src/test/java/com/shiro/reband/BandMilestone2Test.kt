@@ -129,8 +129,8 @@ class BandMilestone2Test {
             enableQuickReply = true
         )
         assertTrue(notifPayload.containsSubarray(byteArrayOf(0x18, 42)))
-        assertTrue(notifPayload.containsSubarray(byteArrayOf(0x68, 16)))
-        assertTrue(notifPayload.containsSubarray(byteArrayOf(0x70, 17)))
+        assertTrue(notifPayload.containsSubarray(byteArrayOf(0x68, 23))) // responseOptions: Keyboard | Dictation | Voice | Canned
+        assertTrue(notifPayload.containsSubarray(byteArrayOf(0x70, 16))) // defaultButtonTypes: ReplyPanel
     }
 
     @Test
