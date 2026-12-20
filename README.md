@@ -3,6 +3,8 @@
 **ReBand** is a free, open-source, 100% local Android companion app for the **Microsoft Band** (Band 1 / Cargo) and **Microsoft Band 2** (Envoy) — built with Kotlin, Jetpack Compose, and Material 3 with zero Microsoft cloud dependencies.
 
 ---
+> [!WARNING]
+> **Microsoft Band 1 (Cargo) support is best-effort and untested on live hardware.** ReBand is developed and tested primarily on a **Microsoft Band 2 (Envoy)**. While Band 1 protocol paths and hardware gating (hiding Band 2-only features) are included based on documentation and static analysis, bugs or missing features may occur.
 
 ## Features
 
