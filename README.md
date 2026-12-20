@@ -74,7 +74,7 @@ Full license texts and attributions are available inside the app under **Menu �
 - **ksiazkowicz / libmsftband** (`MIT`, [GitHub](https://github.com/ksiazkowicz/libmsftband)) — sensor & notification protocol definitions
 - **hire-marat / msband-py** ([GitHub](https://github.com/hire-marat/msband-py)) — Zippy framing, push service UUIDs & vibration pattern IDs
 - **Freeyourgadget / Gadgetbridge PR #2746** (`ITCactus/MsftBandConstants.java`, [Codeberg](https://codeberg.org/Freeyourgadget/Gadgetbridge)) — Band hardware Bluetooth UUID reference
-- **MicrosoftBandDev** (`msband-lib-9th`, `archive`) — community protocol & firmware layout reference
+- **MicrosoftBandDev** ([Github](https://github.com/MicrosoftBandDev/) `msband-lib-9th`, `archive`) — community protocol & firmware layout reference
 
 ---
 
