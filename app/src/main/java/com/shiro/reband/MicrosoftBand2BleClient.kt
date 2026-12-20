@@ -7006,6 +7006,28 @@ class Band2BleClient(
                                         Log.i(TAG, "RFCOMM Push: Cortana Context packet received (${contextData.size} bytes)")
                                         mainHandler.post { callback.onCortanaContext(contextData) }
                                     }
+                                    PushServicePacketType.Keyboard -> {
+                                        if (packet.size >= 8) {
+                                            val msgType = packet[6].toInt() and 0xFF
+                                            val wordIndex = packet[7].toInt() and 0xFF
+                                            when (msgType) {
+                                                0 -> { // KeyboardMessageType.Init -> reply immediately with Inited
+                                                    Log.i(TAG, "RFCOMM Push: Keyboard Init -> replying with 0x9F00 Init ACK")
+                                                    sendCommandNoWait(BandCommands.KeyboardCommand, mapOf("msgType" to 0, "wordIndex" to wordIndex))
+                                                }
+                                                2, 3 -> { // CandidatesForNextWord / CandidatesForWord -> reply immediately with 0 candidates so Band doesn't stall
+                                                    sendCommandNoWait(BandCommands.KeyboardCommand, mapOf("msgType" to msgType, "wordIndex" to wordIndex))
+                                                }
+                                                else -> {
+                                                    // PreInit(5), PreInitV2(7), Stroke(1), End(4) — no response required
+                                                    Log.d(TAG, "RFCOMM Push: Keyboard msgType=$msgType wordIndex=$wordIndex (${packet.size - 6}B)")
+                                                }
+                                            }
+                                        }
+                                    }
+                                    PushServicePacketType.KeyboardSetContent -> {
+                                        Log.d(TAG, "RFCOMM Push: Keyboard context packet (${packet.size - 6}B)")
+                                    }
                                     else -> {}
                                 }
                             }
