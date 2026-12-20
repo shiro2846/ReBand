@@ -130,4 +130,21 @@ class BandNotificationPayloadTest {
         assertFalse(missed.containsKey(13))
         assertFalse(missed.containsKey(14))
     }
+
+    @Test
+    fun tileMessageQuickReplySetsResponseOptionsAndReplyPanel() {
+        val fields = readProtobufFields(
+            BandNotificationBuilder.buildTileMessagePayload(
+                title = "Alice",
+                body = "Hey there!",
+                tileId = BuiltInTile.Messages.uuid,
+                timestampEpochMillis = 1_700_000_000_000L,
+                enableQuickReply = true
+            )
+        )
+        // Field 13 = responseOptions: Keyboard(1) | Dictation(2) | Voice(4) | Canned(16) = 23
+        assertEquals(23, fields[13]!![0].toInt())
+        // Field 14 = defaultButtonTypes: ReplyPanel(16)
+        assertEquals(16, fields[14]!![0].toInt())
+    }
 }
