@@ -1294,6 +1294,31 @@ object BandCommands {
         }
     )
 
+    // ── On-Wrist Keyboard (Facility 0x9F / LibraryKeyboard, Band 2) ─────────
+    // 407-byte struct matching KeyboardCommand.java:
+    //   [0]      uint8     msgType (0=Init, 2=CandidatesForNextWord, 3=CandidatesForWord, 4=End)
+    //   [1]      uint8     numCandidates (0..4)
+    //   [2]      uint8     wordIndex
+    //   [3..6]   uint32_le dataLength
+    //   [7..406] byte[400] null-terminated UTF-8 candidate strings
+    val KeyboardCommand = BandCommand(
+        name = "Keyboard_Command",
+        facility = Facility.LibraryKeyboard,
+        code = 0,
+        transferless = false,
+        argumentBuilder = { EMPTY_PACKET },
+        payloadBuilder = { kwargs ->
+            val msgType = (kwargs["msgType"] as? Int) ?: 0
+            val wordIndex = (kwargs["wordIndex"] as? Int) ?: 0
+            val buf = ByteBuffer.allocate(407).order(ByteOrder.LITTLE_ENDIAN)
+            buf.put(msgType.toByte())
+            buf.put(0.toByte()) // numCandidates
+            buf.put(wordIndex.toByte())
+            buf.putInt(0) // dataLength
+            buf.array()
+        }
+    )
+
     val SRAMFWUpdateLoadData = BandCommand(
         name = "SRAMFWUpdate_LoadData",
         facility = Facility.LibrarySRAMFWUpdate,
