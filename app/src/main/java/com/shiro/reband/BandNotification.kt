@@ -419,12 +419,14 @@ object BandNotificationBuilder {
             writeVarint(bos, flags)
         }
 
-        // Fields 13 & 14: Quick Reply panel & canned response capabilities (matches SMSMessageCommandPB)
+        // Fields 13 & 14: Quick Reply panel & response capabilities (per Notifications.proto):
+        //   Field 13 (tag 0x68) responseOptions    = Keyboard(1) | Dictation(2) | Voice(4) | Canned(16) = 23
+        //   Field 14 (tag 0x70) defaultButtonTypes = ReplyPanel(16)
         if (enableQuickReply) {
-            bos.write(0x68) // Field 13: DefaultButtonTypes = 16 (ReplyPanel)
+            bos.write(0x68) // Field 13: responseOptions
+            writeVarint(bos, 23)
+            bos.write(0x70) // Field 14: defaultButtonTypes
             writeVarint(bos, 16)
-            bos.write(0x70) // Field 14: ResponseOptions = 17 (Canned | Voice/Keyboard)
-            writeVarint(bos, 17)
         }
 
         return bos.toByteArray()
